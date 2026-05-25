@@ -1,0 +1,7 @@
+services:
+
+  books_pipeline:
+
+    build: .
+
+    container_name: books_pipeline
